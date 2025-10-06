@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Bharat Ki Kranti — 1857 to 1947 | Rautela Junction</title>
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --card:#111;
+      --accent:#d32f2f;
+      --muted:#bdbdbd;
+      --glass: rgba(255,255,255,0.03);
+    }
+    html,body{height:100%;margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,'Noto Sans',sans-serif;background:var(--bg);color:#fff;}
+    .container{max-width:900px;margin:0 auto;padding:18px;}
+    header{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+    .avatar{
+      width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#ff5f6d,#ffc371);display:flex;align-items:center;justify-content:center;font-weight:700;color:#111;font-size:18px;
+    }
+    h1{font-size:20px;margin:0}
+    p.lead{color:var(--muted);margin:6px 0 18px;font-size:14px}
+    .timeline{display:flex;flex-direction:column;gap:14px}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border-radius:12px;padding:12px;border:1px solid rgba(255,255,255,0.04);backdrop-filter: blur(4px);
+      display:flex;gap:12px;align-items:flex-start;
+    }
+    .thumb{
+      width:110px;height:80px;border-radius:8px;flex-shrink:0;object-fit:cover;border:1px solid rgba(0,0,0,0.3);
+      background:var(--glass);
+    }
+    .meta{flex:1}
+    .year{font-size:13px;color:var(--muted);margin-bottom:6px}
+    .title{font-weight:700;margin:0 0 6px}
+    .desc{margin:0;color: #ddd;font-size:14px;line-height:1.4}
+    .caption{font-size:12px;color:var(--muted);margin-top:8px}
+    .actions{display:flex;gap:8px;margin-top:10px}
+    .btn{background:var(--accent);border:none;color:white;padding:8px 12px;border-radius:10px;font-weight:600;cursor:pointer}
+    .small{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 10px;border-radius:10px;color:var(--muted);font-weight:600}
+    footer{margin-top:20px;color:var(--muted);font-size:13px;text-align:center}
+    /* responsive */
+    @media (max-width:420px){
+      .thumb{width:100px;height:70px}
+      .container{padding:12px}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">RJ</div>
+      <div>
+        <h1>Bharat Ki Kranti — 1857 से 1947</h1>
+        <p class="lead">Rautela Junction presents : स्वतंत्रता संग्राम की मुख्य घटनाएँ, तसवीरों के साथ।</p>
+      </div>
+    </header>
+
+    <main class="timeline">
+      <!-- 1857 -->
+      <article class="card">
+        <img class="thumb" src="images/1857.jpg" alt="1857 First War of Independence" />
+        <div class="meta">
+          <div class="year">1857</div>
+          <h2 class="title">First War of Independence / 1857</h2>
+          <p class="desc">1857 का विद्रोह — सैनिकों (sepoys) और आम जनता का अंग्रेजों के खिलाफ पहला बड़ा विद्रोह, जो भारतीय स्वतंत्रता आन्दोलन की नींव बना।</p>
+          <div class="caption">Suggested image: sepoy or 1857 painting</div>
+        </div>
+      </article>
+
+      <!-- 1885 INC -->
+      <article class="card">
+        <img class="thumb" src="images/inc1885.jpg" alt="Formation of Indian National Congress 1885" />
+        <div class="meta">
+          <div class="year">1885</div>
+          <h2 class="title">Indian National Congress (INC) — 1885</h2>
+          <p class="desc">राष्ट्रीय राजनीतिक मंच की स्थापना, जिसने धीरे-धीरे स्वतंत्रता आंदोलन का नेतृत्व किया।</p>
+          <div class="caption">Suggested image: early INC meeting / leaders</div>
+        </div>
+      </article>
+
+      <!-- 1905 Partition of Bengal -->
+      <article class="card">
+        <img class="thumb" src="images/bengal1905.jpg" alt="Partition of Bengal 1905" />
+        <div class="meta">
+          <div class="year">1905</div>
+          <h2 class="title">Partition of Bengal — 1905</h2>
+          <p class="desc">बंगाल का विभाजन — व्यापक विरोध और स्वदेशी आंदोलन को मजबूती मिली; बाद में यह विभाजन रद्द हुआ।</p>
+          <div class="caption">Suggested image: protests / swadeshi movement</div>
+        </div>
+      </article>
+
+      <!-- 1919 Jallianwala -->
+      <article class="card">
+        <img class="thumb" src="images/jallianwala1919.jpg" alt="Jallianwala Bagh 1919" />
+        <div class="meta">
+          <div class="year">1919</div>
+          <h2 class="title">Jallianwala Bagh Massacre — 1919</h2>
+          <p class="desc">अमृतसर में निर्दोष लोगों पर गोलीबारी — देशभर में गहरा आक्रोश और स्वतंत्रता आंदोलन को नई ऊर्जा मिली।</p>
+          <div class="caption">Suggested image: memorial / historic photos</div>
+        </div>
+      </article>
+
+      <!-- 1920 Non-cooperation -->
+      <article class="card">
+        <img class="thumb" src="images/noncoop1920.jpg" alt="Non-Cooperation Movement 1920" />
+        <div class="meta">
+          <div class="year">1920-22</div>
+          <h2 class="title">Non-Cooperation Movement — 1920</h2>
+          <p class="desc">गांधी जी का अहिंसात्मक सत्याग्रह और सरकारी सेवाओं का बहिष्कार — जन-आंदोलन का रूप लिया।</p>
+          <div class="caption">Suggested image: Gandhi or mass protest</div>
+        </div>
+      </article>
+
+      <!-- 1930 Salt March -->
+      <article class="card">
+        <img class="thumb" src="images/salt1930.jpg" alt="Salt March 1930" />
+        <div class="meta">
+          <div class="year">1930</div>
+          <h2 class="title">Salt March (Dandi March) — 1930</h2>
+          <p class="desc">नमक सत्याग्रह — अंग्रेजी कानून के खिलाफ शांतिपूर्ण प्रतिरोध जिसने देश भर में समर्थन हासिल किया।</p>
+          <div class="caption">Suggested image: Gandhi at Dandi</div>
+        </div>
+      </article>
+
+      <!-- 1942 Quit India -->
+      <article class="card">
+        <img class="thumb" src="images/quit1942.jpg" alt="Quit India Movement 1942" />
+        <div class="meta">
+          <div class="year">1942</div>
+          <h2 class="title">Quit India Movement — 1942</h2>
+          <p class="desc">'Do or Die' का आह्वान — व्यापक जनआंदोलन और अंग्रेजों पर दबाव बढ़ा।</p>
+          <div class="caption">Suggested image: mass protests</div>
+        </div>
+      </article>
+
+      <!-- 1947 Independence -->
+      <article class="card">
+        <img class="thumb" src="images/independence1947.jpg" alt="Indian Independence 1947" />
+        <div class="meta">
+          <div class="year">15 August 1947</div>
+          <h2 class="title">स्वतंत्रता और विभाजन — 1947</h2>
+          <p class="desc">लंबी लड़ाई के बाद भारत स्वतंत्र हुआ। साथ ही विभाजन के कारण बहुत दुखद घटनाएँ और प्रवासन भी हुए।</p>
+          <div class="caption">Suggested image: flag hoisting / crowd</div>
+        </div>
+      </article>
+    </main>
+
+    <div class="actions" style="margin-top:18px;">
+      <button class="btn" onclick="window.open('https://www.youtube.com/@RautelaJunction','_blank')">Visit My YouTube</button>
+      <button class="small" onclick="window.open('https://instagram.com/your_instagram','_blank')">Instagram</button>
+    </div>
+
+    <footer>
+      <p>Images: upload your own images in <code>images/</code> folder. Replace filenames in the code if needed.</p>
+      <p>Created by Rautela Junction • ©</p>
+    </footer>
+  </div>
+</body>
+</html>
